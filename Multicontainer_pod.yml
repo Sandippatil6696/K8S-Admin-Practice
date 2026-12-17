@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    id1: nginx
+    id2: busybox
+  name: multicontainer-pod
+spec:
+  containers:
+  - image: nginx
+    name: nginx
+
+  - image: busybox
+    name: busybox
+    command: ['sh', '-c', 'echo The app is running! && sleep 3600'] 
