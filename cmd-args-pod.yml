@@ -1,0 +1,10 @@
+kind: Pod
+apiVersion: v1
+metadata:
+  name: cmd-args-pod 
+spec:
+  containers: 
+  - name: cmd-args-container
+    image: busybox
+    command: ["ping"]
+    args: ["-c","30", "google.com"]
